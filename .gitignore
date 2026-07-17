@@ -1,0 +1,23 @@
+# Ignore secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Output
+outputs/*.docx
+
+# Large files
+*.mp4
+
